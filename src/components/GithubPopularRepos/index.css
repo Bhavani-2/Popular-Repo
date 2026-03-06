@@ -1,0 +1,45 @@
+/* Write your CSS here */
+* {
+  font-family: 'Roboto';
+}
+
+.git-main-container {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  min-height: 100vh;
+}
+.heading {
+  color: #0f172a;
+  font-family: 'Lobster';
+}
+.unorder-list {
+  display: flex;
+  flex-direction: row;
+}
+.unorder-item-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 70vw;
+  justify-content: center;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+}
+.failure-img {
+  height: 500px;
+}
+.failure-head {
+  color: #1e293b;
+}
+@media (max-width: 767px) {
+  .unorder-item-container {
+    width: 100vw;
+  }
+  .unorder-list {
+    flex-wrap: wrap;
+  }
+}
